@@ -12,3 +12,7 @@ test-results/
 
 dist/
 website/downloads/*.exe
+website/data/
+website/backups/
+website/*.bak
+website/*.log
